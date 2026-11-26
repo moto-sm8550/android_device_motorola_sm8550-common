@@ -34,5 +34,9 @@ media.stagefright.audio.deep=false
 # Motorola
 ro.mot.build.customerid=global
 
+# RKP
+remote_provisioning.enable_rkpd=true
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
+
 # System server
 arm64.memtag.process.system_server=off
